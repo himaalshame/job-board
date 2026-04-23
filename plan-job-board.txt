@@ -1,0 +1,43 @@
+src/
+├── components/
+│   ├── Navbar.jsx
+│   ├── JobCard.jsx
+│   ├── SearchBar.jsx
+│   ├── Filters.jsx
+│   └── Pagination.jsx
+├── pages/
+│   ├── Home.jsx
+│   └── JobDetails.jsx
+├── hooks/
+│   └── useJobs.js
+├── services/
+│   └── api.js
+└── App.jsx
+
+
+Core
+React.js — بناء الـ UI بالـ Components
+Vite — بيخلي المشروع يشتغل بسرعة أثناء التطوير
+JavaScript (ES6+) — لغة البرمجة الأساسية
+
+Routing
+React Router DOM — التنقل بين الصفحات (Home / JobDetails)
+
+Data Fetching
+Axios — بيجيب البيانات من الـ API بشكل أنظف من fetch
+Custom Hook (useJobs) — بيحوّل منطق جلب البيانات لحاجة قابلة لإعادة الاستخدام
+
+Styling
+Tailwind CSS — تصميم سريع واحترافي بدون كتابة CSS يدوي
+
+API
+Remotive API — مصدر بيانات الوظائف، مجانية ومش محتاج API key
+
+State Management
+useState — لحفظ البيانات المحلية (بحث، فلتر، صفحة حالية)
+useEffect — لتشغيل الـ API call لما الصفحة تفتح
+
+UX Features
+Loading State — Skeleton أو Spinner لما البيانات بتتحمل
+Error State — رسالة لو الـ API فشلت
+Empty State — رسالة لو مفيش نتائج
